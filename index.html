@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Urooj 🎂</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="float"></div><canvas id="fx"></canvas>
+<div id="music"><button id="mbtn" class="playing" title="Music ON/OFF">🎵</button><input id="vol" type="range" min="0" max="1" step=".05" value=".5" title="Volume"></div>
+
+<section id="pw" class="screen active"><div class="glass">
+<h1>A Special Surprise Awaits You!</h1><div class="gift">🎁</div>
+<input id="pwin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" placeholder="Enter password" autocomplete="off">
+<button id="pwbtn" class="btn">Open for Your Surprise 🎁</button><p id="err"></p></div></section>
+
+<section id="welcome" class="screen"><div class="bg-balloons"></div>
+<h1 class="glow big">Happy Birthday Urooj! 🎂❤️</h1>
+<button class="btn" data-next="letter">Let's Begin Your Surprise ✨</button></section>
+
+<section id="letter" class="screen">
+<div id="env" class="env"><div class="flap"></div><div class="pocket"></div><div class="seal">❤</div><p class="tap">Tap the heart to open</p></div>
+<div id="paper" class="paper glass"><h2 class="glow">My Dearest Urooj,</h2>
+<p>Happy Birthday! Today the world celebrates one of its softest, brightest souls, and I wanted to give you a little corner of the internet that is only yours.</p>
+<p>You have a smile that can quiet a heavy day. Your kindness never asks for attention, yet it changes the room it walks into. The way you care, laugh and simply are makes people feel lucky to know you.</p>
+<p>You are precious in a way words struggle to hold. You are not just special on your birthday. You are special every ordinary day, in every small moment, whether you notice it or not.</p>
+<p>I pray that every dream you carry quietly in your heart finds its way to you. May your health stay strong, your path be full of success, your heart be at peace and your days be filled with real, lasting happiness.</p>
+<p>You deserve all the beautiful things in life: love that feels safe, laughter that makes your stomach hurt, mornings that feel gentle and nights that feel full of stars. Never settle for less than that.</p>
+<p>When the days get hard, remember how many hearts are glad you exist. You are stronger than you think and more loved than you know.</p>
+<p>So today, be celebrated. Eat the cake, make the wish, and smile that beautiful smile. This new year of your life is going to be gentle with you.</p>
+<p class="sig">With all my love and prayers,<br>Someone who is so glad you exist ❤️</p>
+<button class="btn" data-next="balloons">Continue 🎈</button></div></section>
+
+<section id="balloons" class="screen"><h2 class="glow">Pop the balloons, Urooj! 🎈</h2>
+<div class="row"><button class="balloon b1" data-m="You are one of the most beautiful reasons to smile. Never stop being the amazing person you are. ❤️"></button>
+<button class="balloon b2" data-m="May every dream in your heart turn into reality. You deserve endless happiness and success. ✨"></button>
+<button class="balloon b3" data-m="May your life always be filled with love, laughter, beautiful memories, and countless blessings. 🌸"></button>
+<button class="balloon b4" data-m="Always remember that you are special, precious, and truly one of a kind. Keep smiling, Urooj! 💖"></button></div>
+<div id="msg" class="glass"></div></section>
+
+<section id="gallery" class="screen"><h2 class="glow">A Beautiful Soul Deserves a Beautiful Day</h2>
+<div class="frame"><img src="assets/images/urooj.png" alt="Urooj"></div>
+<button class="btn" data-next="final">Continue ✨</button></section>
+
+<section id="final" class="screen"><h1 class="glow big">Once Again, Happy Birthday Urooj! ❤️</h1>
+<div class="cake-slot"></div>
+<p class="glass txt">May your life always shine brighter than the stars. Keep smiling, keep shining, and never forget how special you are. May this new chapter bring you endless happiness, love, and beautiful memories.</p>
+<button class="btn" data-next="wish">One Last Surprise 🌟</button></section>
+
+<section id="wish" class="screen"><h1 class="glow">Urooj, It's Time to Make a Wish! ✨</h1>
+<div class="cake-slot"></div>
+<p id="wtxt" class="glass txt">Close your eyes, take a deep breath, and make a beautiful wish in your heart. May the universe bring you everything your heart dreams of. ❤️</p>
+<button id="wbtn" class="btn pulse">I've Made My Wish 💖</button>
+<div id="after" class="hidden"><h2 class="glow">May Every Wish You Make Come True! ❤️</h2>
+<p class="glass txt">Happy Birthday Once Again, Urooj! You deserve all the happiness in this world. Keep smiling and keep shining! 🌸</p>
+<button id="replay" class="btn">Replay Your Surprise ❤️</button></div></section>
+<script src="script.js"></script></body></html>
